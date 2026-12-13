@@ -1,5 +1,5 @@
 
-2 pointer pattern :
+### pointer pattern :
 
 	
 	when you think about two pointer:
